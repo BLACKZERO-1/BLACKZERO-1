@@ -3,21 +3,24 @@
 **M.Sc. Water Science (Incoming, Summer Semester 2027)** · **University of Duisburg-Essen**  
 **B.Sc. Microbiology** · Hands-On Diagnostic & Research Laboratory Background
 
-I combine a microbiology and laboratory background with Python-based data analysis and bioinformatics, preparing for graduate research and technical work in water science, microbial ecology, and environmental/water systems.
+I combine a microbiology and laboratory background with Python-based data analysis and bioinformatics. Ahead of starting my Master's in Water Science in April 2027, I am building reproducible tools and datasets focused on microbial ecology, water systems, and analytical/biological workflows.
 
-### Background & Direction
-- **Academic Transition:** Moving from a **B.Sc. in Microbiology** into **M.Sc. Water Science** at the **University of Duisburg-Essen** (enrollment starting April 2027), connecting microbial and analytical fundamentals with water quality, treatment, and environmental data.
-- **Laboratory Foundation:** Practical laboratory experience from diagnostic testing (including liver function tests) and scientific internships at institutions such as the **National Institutes of Health (NIH)**.
-- **Computational Work:** Using Python and statistical/data workflows to analyze biological datasets, validate inputs, and explore microbial dynamics in water systems such as membrane bioreactors (MBR).
+### Background & Focus
+- **Academic Direction:** Transitioning from a **B.Sc. in Microbiology** into **M.Sc. Water Science** at the **University of Duisburg-Essen** (Summer Semester 2027), bridging microbial and analytical fundamentals with water treatment, environmental monitoring, and computational analysis.
+- **Laboratory Experience:** Hands-on clinical diagnostic testing (including liver function tests) and practical scientific internships across specialized departments at the **National Institutes of Health (NIH)**.
+- **Computational & Water Data Work:** Applying Python and statistical/data workflows to reanalyze biological datasets—such as membrane bioreactor (MBR) biofilm communities—and build validation and sequence analysis utilities.
 
 ### Skills
-- **Programming & Data:** Python (`Pandas`, `NumPy`, `Biopython`, `Matplotlib`, `Scikit-learn`), statistical analysis, Jupyter Notebooks
-- **Bioinformatics & Sequence Tools:** Sequence/data validation, phylogenetic analysis (`MEGA`), NCBI workflows
-- **Laboratory & Diagnostics:** Clinical diagnostic procedures (including LFTs), sample handling, PCR, DNA extraction, gel electrophoresis, standard lab documentation
-- **Version Control:** Git, GitHub
+- **Programming & Data:** Python (`Pandas`, `NumPy`, `Biopython`, `Matplotlib`, `Scikit-learn`), statistical data analysis, Jupyter Notebooks
+- **Bioinformatics & Sequence Tools:** Sequence/data validation, phylogenetic analysis (`MEGA`), NCBI database workflows
+- **Laboratory & Diagnostics:** Clinical diagnostic procedures (including LFTs), sample handling and preparation, PCR, DNA extraction, gel electrophoresis, technical documentation
+- **Tools & Workflow:** Git, GitHub
 
-### Repositories
-- **[mbr-fouling-reanalysis](https://github.com/BLACKZERO-1/mbr-fouling-reanalysis)** — Reanalysis of published membrane bioreactor (MBR) biofilm community data and correlations with fouling/performance.
-- **[Genomics-Toolkit-Pro](https://github.com/BLACKZERO-1/Genomics-Toolkit-Pro)** — Python toolkit for genomic and biological sequence analysis.
-- **[BioValidator-Pro](https://github.com/BLACKZERO-1/BioValidator-Pro)** — Validation tool for structured biological and sequence datasets.
-- **[MicroMind-AI](https://github.com/BLACKZERO-1/MicroMind-AI)** — Python-based microbiology assistant and applied AI project.
+### Pinned Repositories
+- **[mbr-fouling-reanalysis](https://github.com/BLACKZERO-1/mbr-fouling-reanalysis)** — Reanalysis of published membrane bioreactor (MBR) biofilm community data examining correlations with membrane fouling and treatment performance.
+- **[Genomics-Toolkit-Pro](https://github.com/BLACKZERO-1/Genomics-Toolkit-Pro)** — Python toolkit for genomic and biological sequence processing.
+- **[BioValidator-Pro](https://github.com/BLACKZERO-1/BioValidator-Pro)** — Validation utility for structured biological and sequence datasets.
+- **[MicroMind-AI](https://github.com/BLACKZERO-1/MicroMind-AI)** — Python-based microbiology assistant and applied AI experiment.
+
+### Collaboration & Feedback
+I am actively refining these repositories ahead of my graduate program. If you spot outdated assumptions, bugs, documentation gaps, or ways to strengthen the analytical/bioinformatics workflows, please open an **Issue**, start a **Discussion**, or submit a **Pull Request** on any repository.
